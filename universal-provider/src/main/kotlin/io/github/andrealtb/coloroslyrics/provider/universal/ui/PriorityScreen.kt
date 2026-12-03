@@ -39,7 +39,7 @@ import kotlinx.coroutines.withContext
 fun PriorityScreen(onBack: () -> Unit) {
     val context = LocalContext.current
     val labels = remember {
-        mapOf("QQ" to "QQ 音乐", "NETEASE" to "网易云音乐", "KUGOU" to "酷狗音乐", "APPLE_MUSIC" to "Apple Music")
+        mapOf("QQ" to "QQ 音乐", "NETEASE" to "网易云音乐", "KUGOU" to "酷狗音乐", "APPLE_MUSIC" to "Apple Music", "LRCLIB" to "LRCLIB")
     }
     var sourceList by remember { mutableStateOf<List<String>>(emptyList()) }
     val enabledMap = remember { mutableStateMapOf<String, Boolean>() }

@@ -280,12 +280,14 @@ fun SearchScreen(
             val netEaseLabel = stringResource(R.string.source_netease)
             val appleLabel = stringResource(R.string.source_apple)
             val kugouLabel = stringResource(R.string.source_kugou)
+            val lrclibLabel = stringResource(R.string.source_lrclib)
             val chips = listOf<Pair<String, String?>>(allLabel to null) + filterSources.map { id ->
                 val label = when (id) {
                     LyricsSourceAggregator.SourceId.QQ -> qqLabel
                     LyricsSourceAggregator.SourceId.NETEASE -> netEaseLabel
                     LyricsSourceAggregator.SourceId.KUGOU -> kugouLabel
                     LyricsSourceAggregator.SourceId.APPLE_MUSIC -> appleLabel
+                    LyricsSourceAggregator.SourceId.LRCLIB -> lrclibLabel
                 }
                 label to id.label
             }
@@ -492,7 +494,8 @@ private fun CoverArt(url: String) {
         Image(
             bitmap = image,
             contentDescription = null,
-            modifier = Modifier.fillMaxSize(),
+            modifier = Modifier
+                .fillMaxSize(),
             contentScale = ContentScale.Crop
         )
     } else {
