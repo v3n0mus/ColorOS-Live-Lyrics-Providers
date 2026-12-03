@@ -244,7 +244,7 @@ fun HomeScreen(
                             Icons.Filled.CheckCircle,
                             contentDescription = null,
                             modifier = Modifier.size(20.dp),
-                            tint = MaterialTheme.colorScheme.onPrimary
+                            tint = MaterialTheme.colorScheme.onSecondaryContainer
                         )
                     }
                     Spacer(modifier = Modifier.width(12.dp))
@@ -453,6 +453,7 @@ private fun formatSourceName(context: Context, raw: String): String {
         clean.contains("netease") || clean.contains("网易") -> context.getString(R.string.source_netease)
         clean.contains("kugou") || clean.contains("酷狗") -> context.getString(R.string.source_kugou)
         clean.contains("apple") -> context.getString(R.string.source_apple)
+        clean.contains("lrclib") -> context.getString(R.string.source_lrclib)
         clean == "none" || clean == "—" -> "—"
         else -> name.ifBlank { "—" }
     }
