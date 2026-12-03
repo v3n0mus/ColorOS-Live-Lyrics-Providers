@@ -14,7 +14,8 @@ class LyricsSourceAggregator(
     val qqSource: LyricsSource = QQMusicSource(client),
     val netEaseSource: LyricsSource = NetEaseSource(client),
     val appleMusicSource: LyricsSource = AppleMusicLyricSource(client),
-    val kugouSource: LyricsSource = KugouSource(client)
+    val kugouSource: LyricsSource = KugouSource(client),
+    val lrclibSource: LyricsSource = LrclibSource(client)
 ) {
     companion object {
         // Accessed by app IO jobs, so entering a screen never initializes the network stack.
@@ -25,7 +26,8 @@ class LyricsSourceAggregator(
         QQ("QQ音乐"),
         NETEASE("网易云音乐"),
         KUGOU("酷狗音乐"),
-        APPLE_MUSIC("Apple Music")
+        APPLE_MUSIC("Apple Music"),
+        LRCLIB("LRCLIB")
     }
 
     fun source(id: SourceId): LyricsSource = when (id) {
@@ -33,6 +35,7 @@ class LyricsSourceAggregator(
         SourceId.NETEASE -> netEaseSource
         SourceId.KUGOU -> kugouSource
         SourceId.APPLE_MUSIC -> appleMusicSource
+        SourceId.LRCLIB -> lrclibSource
     }
 
     fun sourceOf(label: String): LyricsSource? =

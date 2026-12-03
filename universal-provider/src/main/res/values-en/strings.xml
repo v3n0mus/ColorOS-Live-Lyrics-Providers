@@ -35,6 +35,7 @@
     <string name="source_netease">NetEase Cloud Music</string>
     <string name="source_apple">Apple Music</string>
     <string name="source_kugou">Kugou Music</string>
+    <string name="source_lrclib">LRCLIB</string>
     <string name="language_switched_en">Switched to English</string>
     <string name="language_switched_zh">Switched to Chinese</string>
     <string name="action_language">Language</string>
